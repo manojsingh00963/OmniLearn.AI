@@ -8,7 +8,7 @@ import { useAuth } from '../context/AuthContext';
 const navItems = [
   { name: 'Home', path:'/'},
   { name: 'AIGuide', path: '/aiguide' },
-  { name: 'OmniLearn.AI-aiTools', path: '/toolpageai' },
+  { name: 'Ol-Tools', path: '/toolpageai' },
   { name: 'Explore Skills', path: '/courses' },
   { name: 'Projects', path: '/projects' },
   { name: 'Mentors', path: '/mentors' },
@@ -55,7 +55,8 @@ const Navbar = () => {
           
           {/* Logo */}
           <div className="flex items-center gap-2">
-            <img src='src/assets/logo.png' style={{width:200, height:65}}/>
+            <img className=' relative ' src='src/assets/logo.png' style={{width:50, height:50}}/>
+            <p className=' absolute left-16 z-10 font-extrabold ' >MniLearn.AI</p>
           </div>
 
           {/* Desktop Navigation */}
